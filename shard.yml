@@ -1,0 +1,10 @@
+name: ara3890
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Transport Access Audit — accessibility evaluator for accessible transport with a local checklist and exportable report (ARA 3890, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3890:
+    main: src/main.cr
