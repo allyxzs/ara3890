@@ -1,0 +1,33 @@
+{
+ "n": 3890,
+ "name": "Transport Access Audit",
+ "function": "accessibility evaluator for accessible transport with a local checklist and exportable report",
+ "palette": "#fdba74",
+ "layout": "split",
+ "port": 38900,
+ "defaults": [
+  36.0,
+  22.0,
+  3.0,
+  23.0
+ ],
+ "result": [
+  61.11,
+  14.0,
+  322.0,
+  21.43
+ ],
+ "inputs": [
+  "Checklist items checked",
+  "Items passing",
+  "Critical barriers found",
+  "Minutes to fix one item"
+ ],
+ "outputs": [
+  "Pass rate (%)",
+  "Items to fix",
+  "Estimated fix time (min)",
+  "Critical share of failures (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 60 m0 -6 a6 6 0 0 1 6 6 a12 12 0 0 1 -12 12 a24 24 0 0 1 -24 -24 a42 42 0 0 1 42 -42\" fill=\"none\" stroke=\"#fdba74\" stroke-width=\"7\"/></svg>"
+}
